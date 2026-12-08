@@ -107,8 +107,13 @@ Environment variables are loaded by `dotenv-rails` from `.env`, `.env.developmen
 | `API_URL` | Yes | Public base URL of this API, used to build the email verification link. |
 | `FRONTEND_URL` | Yes | Frontend base URL, used for email-verification redirects. |
 | `ALLOWED_ORIGINS` | Yes | Comma-separated CORS origins (defaults to `http://localhost:5173`). Credentials are enabled. |
+| `SENTRY_DSN` | No | Sentry DSN for error monitoring. Monitoring is disabled when unset. |
+| `SENTRY_ENVIRONMENT` | No | Sentry environment label (defaults to `Rails.env`). |
+| `SENTRY_RELEASE` | No | Sentry release name (defaults to the git SHA). |
 
 Development/production use the `:gmail_api` mailer delivery method, so the Google credentials and `GMAIL_SENDER` must be configured for verification emails to send. The test environment uses the `:test` delivery method.
+
+Sentry error monitoring is enabled in development, production, and staging when `SENTRY_DSN` is set. Performance sampling runs at `0.1` in production and `1.0` elsewhere. When deploying with Docker/Kamal, set `SENTRY_DSN` and `SENTRY_ENVIRONMENT=production` in the deploy environment — `.env` files are not loaded in production.
 
 ## Database Setup
 
