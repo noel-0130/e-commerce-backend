@@ -61,3 +61,7 @@ gem "activerecord-session_store"
 gem "bcrypt", "~> 3.1.7"
 
 gem "factory_bot_rails", "~> 6.5", groups: [:development, :test]
+
+gem "stackprof"
+gem "sentry-ruby"
+gem "sentry-rails"

@@ -1,0 +1,11 @@
+Sentry.init do |config|
+  config.dsn = ENV["SENTRY_DSN"]
+  config.enabled_environments = %w[development production staging]
+  config.environment = ENV.fetch("SENTRY_ENVIRONMENT", Rails.env)
+  config.release = ENV["SENTRY_RELEASE"] if ENV["SENTRY_RELEASE"].to_s != ""
+
+  config.breadcrumbs_logger = [:active_support_logger, :http_logger]
+  config.traces_sample_rate = Rails.env.production? ? 0.1 : 1.0
+  config.profiles_sample_rate = Rails.env.production? ? 0.1 : 1.0
+  config.rails.structured_logging.enabled = true
+end
