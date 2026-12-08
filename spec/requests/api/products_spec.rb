@@ -60,7 +60,7 @@ RSpec.describe "Products API", type: :request do
         price: 1000,
         stock: 5
       )
-    
+
     patch "/api/products/#{product.id}", params: {
       product: {
         name: "Updated Mouse",
@@ -74,7 +74,7 @@ RSpec.describe "Products API", type: :request do
     expect(product.name).to eq("Updated Mouse")
     expect(product.price).to eq(1500)
     expect(product.stock).to eq(5)
-    end  
+    end
   end
 
   describe "DELETE /api/products/:id" do
@@ -91,6 +91,4 @@ RSpec.describe "Products API", type: :request do
       expect(response).to have_http_status(:no_content)
     end
   end
-
-
 end

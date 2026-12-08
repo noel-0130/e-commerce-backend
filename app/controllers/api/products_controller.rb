@@ -10,13 +10,13 @@ class Api::ProductsController < ApplicationController
     if product.save
       render json: product, status: :created
     else
-      render json: { errors: product.errors.full_messages , status: :unprocessable_content }
+      render json: { errors: product.errors.full_messages, status: :unprocessable_content }
     end
   end
 
   def show
     product = Product.find(params[:id])
-    render json:product
+    render json: product
   end
 
   def destroy
@@ -39,6 +39,12 @@ class Api::ProductsController < ApplicationController
   private
 
   def product_params
-    params.require(:product).permit(:name, :description, :price, :stock)
+    params.require(:product).permit(
+      :name,
+      :description,
+      :price,
+      :stock,
+      :image_url
+    )
   end
 end

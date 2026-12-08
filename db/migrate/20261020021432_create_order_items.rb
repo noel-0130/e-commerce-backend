@@ -5,7 +5,7 @@ class CreateOrderItems < ActiveRecord::Migration[8.1]
       t.references :product, null: false, foreign_key: true
       t.string :product_name
       t.decimal :price, precision: 10, scale: 2, null: false
-      t.integer :quantity, null:false
+      t.integer :quantity, null: false
 
       t.timestamps
     end
