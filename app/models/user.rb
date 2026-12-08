@@ -13,7 +13,7 @@ class User < ApplicationRecord
   validate :google_or_password_present
 
   generates_token_for :email_verification, expires_in: 24.hours do
-    [email, email_verified_at]
+    [ email, email_verified_at ]
   end
 
   def email_verified?

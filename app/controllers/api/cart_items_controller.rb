@@ -1,6 +1,6 @@
 class Api::CartItemsController < ApplicationController
-  before_action :set_cart, only: [:create, :update, :destroy]
-  before_action :set_cart_item, only: [:update, :destroy]
+  before_action :set_cart, only: [ :create, :update, :destroy ]
+  before_action :set_cart_item, only: [ :update, :destroy ]
 
   def create
     product = Product.find(cart_items_params[:product_id])

@@ -154,4 +154,4 @@ ActiveRecord::Base.transaction do
 end
 
 puts "Products updated: #{Product.count}"
-puts "Products without images: #{Product.where(image_url: [nil, ""]).count}"
+puts "Products without images: #{Product.where(image_url: [ nil, "" ]).count}"

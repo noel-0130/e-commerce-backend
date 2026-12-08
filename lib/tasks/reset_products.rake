@@ -18,7 +18,7 @@ namespace :db do
       User.delete_all
 
       puts "Deleting products without images..."
-      Product.where(image_url: [nil, ""]).destroy_all
+      Product.where(image_url: [ nil, "" ]).destroy_all
 
       puts "Updating or creating products..."
       Rake::Task["db:seed"].reenable
@@ -30,6 +30,6 @@ namespace :db do
     puts "Orders: #{Order.count}"
     puts "Carts: #{Cart.count}"
     puts "Products: #{Product.count}"
-    puts "Products without images: #{Product.where(image_url: [nil, ""]).count}"
+    puts "Products without images: #{Product.where(image_url: [ nil, "" ]).count}"
   end
 end
