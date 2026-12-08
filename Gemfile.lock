@@ -120,7 +120,7 @@ GEM
     factory_bot_rails (6.5.1)
       factory_bot (~> 6.5)
       railties (>= 6.1.0)
-    faraday (2.15.0)
+    faraday (2.15.1)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -131,11 +131,11 @@ GEM
       raabro (~> 1.4)
     globalid (1.5.0)
       activesupport (>= 6.1)
-    google-cloud-env (2.4.1)
+    google-cloud-env (2.4.3)
       base64 (~> 0.2)
       faraday (>= 1.0, < 3.a)
-    google-logging-utils (0.2.1)
-    googleauth (1.17.6)
+    google-logging-utils (0.2.2)
+    googleauth (1.17.10)
       faraday (>= 1.0, < 3.a)
       google-cloud-env (~> 2.2)
       google-logging-utils (~> 0.1)
@@ -153,7 +153,7 @@ GEM
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
     json (3.2.0)
-    jwt (3.3.0)
+    jwt (3.4.0)
       base64
     kamal (2.12.0)
       activesupport (>= 7.0)
@@ -230,7 +230,7 @@ GEM
       prettyprint
     prettyprint (0.2.1)
     prism (1.9.0)
-    pstore (0.2.1)
+    pstore (0.3.0)
     public_suffix (7.1.0)
     puma (8.2.0)
       nio4r (~> 2.0)
@@ -345,10 +345,10 @@ GEM
       bigdecimal
       concurrent-ruby (~> 1.0, >= 1.0.2)
       logger
-    signet (0.22.1)
+    signet (0.22.4)
       addressable (~> 2.8)
       faraday (>= 0.17.5, < 3.a)
-      jwt (>= 1.5, < 4.0)
+      jwt (>= 2.2.2, < 4.0)
     solid_cable (4.1.0)
       actioncable (>= 7.2)
       activejob (>= 7.2)
