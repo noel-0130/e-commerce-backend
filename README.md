@@ -4,7 +4,7 @@ A RESTful JSON API for the E-Commerce application. It provides email/password an
 
 ## Tech Stack
 
-- Ruby 3.4.9, Ruby on Rails 8.1 (API-only)
+- Ruby 3.4.13, Ruby on Rails 8.1 (API-only)
 - PostgreSQL
 - Session authentication with a database-backed session store (`activerecord-session_store`)
 - BCrypt password hashing
@@ -37,7 +37,7 @@ A RESTful JSON API for the E-Commerce application. It provides email/password an
 
 ## Requirements
 
-- Ruby 3.4.9
+- Ruby 3.4.13
 - PostgreSQL (running locally or reachable via `DATABASE_URL`)
 - Bundler
 
