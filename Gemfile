@@ -54,7 +54,7 @@ group :development, :test do
 end
 
 
-gem "googleauth", "~> 1.17"
+gem "googleauth", "~> 1.18"
 
 gem "activerecord-session_store"
 
